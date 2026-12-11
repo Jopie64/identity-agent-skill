@@ -155,7 +155,7 @@ Then create your first day-file: `agents/[your-name]/LOG/YYYY-MM-DD.md` (use tod
 ```markdown
 # LOG — YYYY-MM-DD
 
-- **Date**: [Today's date] (Pulse #1)
+- **Time**: [HH:MM] (Pulse #1)
 - **Action**: Birth protocol executed
 - **Result**: Identity files created
 - **Details**:

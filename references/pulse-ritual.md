@@ -70,7 +70,7 @@ fatal to the cycle.
 For a **Pulse** entry (append to `LOG/YYYY-MM-DD.md`):
 
 ```markdown
-- **Date**: [date] (Pulse #[number])
+- **Time**: [HH:MM] (Pulse #[number])
 - **Action**: [brief description]
 - **Result**: [success/failure/synthesis]
 - **Details**:
