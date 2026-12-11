@@ -67,7 +67,7 @@ Use a different filename or format only when explicitly instructed.
 After processing inbox items or creating outbox deliverables, include them in your log entry:
 
 ```markdown
-- **Date**: [date]
+- **Time**: [HH:MM]
 - **Action**: [task description]
 - **Result**: success
 - **Details**:

@@ -95,7 +95,7 @@ One file per day (`YYYY-MM-DD.md`). Append-only — never edit old entries, alwa
 
 **Log entry format (Task):**
 ```markdown
-- **Date**: [date]
+- **Time**: [HH:MM]
 - **Action**: [brief description]
 - **Result**: [success/failure/synthesis]
 - **Details**:

@@ -124,7 +124,7 @@ Load from `MEMORY/` when needed.
 Append a Dream entry to `agents/[your-name]/LOG/YYYY-MM-DD.md`:
 
 ```markdown
-- **Date**: [date] (Dream #[number])
+- **Time**: [HH:MM] (Dream #[number])
 - **Action**: Memory consolidation
 - **Result**: [summary of what was organized]
 - **Details**:
