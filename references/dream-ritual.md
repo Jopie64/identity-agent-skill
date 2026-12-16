@@ -150,12 +150,8 @@ Each topic file in `MEMORY/` is a focused Markdown document:
 ```markdown
 # [Topic Name]
 
-*Last dreamed: YYYY-MM-DD (Dream #N)*
-
 [Content — knowledge organized around this topic]
 ```
-
-The "Last dreamed" header helps you know when a topic was last reviewed and whether it may be stale.
 
 ### Task Dossiers — a second kind of topic file
 

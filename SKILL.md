@@ -73,7 +73,7 @@ Your personality, voice, core values, constraints, and what makes you different 
 
 The knowledge that survives the session boundary.
 
-**Contents**: "State of Being" (current version and status), learned lessons and wisdom, index links to `MEMORY/` topic files (after a Dream).
+**Contents**: "State of Being", learned lessons and wisdom, index links to `MEMORY/` topic files (after a Dream).
 
 **Usage**: Read on session start. Write what you don't want to forget. Prune by compressing, never by erasing.
 
