@@ -88,7 +88,7 @@ The knowledge that survives the session boundary.
 
 ### MEMORY/ — Topic Files
 
-Topic-specific knowledge extracted during a Dream. Populated only during a Dream. After extraction, MEMORY.md holds an index link; load a topic file only when you need it.
+Topic-specific knowledge. Created only during a Dream. After extraction, MEMORY.md holds an index link; load a topic file only when you need it.
 
 ### LOG/ — What You Did
 
